@@ -796,7 +796,7 @@ var CSS=[
 ".mm-pts{padding-bottom:16px}",
 ".mm-promo{position:relative;height:92px;border-radius:20px;background:linear-gradient(130deg,#0b5cff,#00cdfe);color:#fff;padding:13px 14px;overflow:hidden;margin-bottom:10px}",
 ".mm-promo small{font:700 9px var(--head);letter-spacing:.16em;opacity:.85}",
-".mm-promo h5{margin:4px 0 8px;font:800 19px/1.05 var(--head);letter-spacing:-.02em;color:#fff}",
+".mm-promo .mm-h5{margin:4px 0 8px;font:800 19px/1.05 var(--head);letter-spacing:-.02em;color:#fff}",
 ".mm-promo .b{display:inline-block;background:#fff;color:#0b3aa8;font:700 10px var(--head);padding:6px 11px;border-radius:99px}",
 ".mm-promo:before,.mm-promo:after{content:\"\";position:absolute;border-radius:50%;background:rgba(255,255,255,.18)}",
 ".mm-promo:before{width:110px;height:110px;right:-26px;top:-34px}.mm-promo:after{width:60px;height:60px;right:44px;bottom:-30px}",
@@ -842,7 +842,7 @@ var CSS=[
 ".mm-scr.mm-on2 .mm-ok circle{animation:mm-draw .8s .25s cubic-bezier(.6,0,.2,1) forwards}",
 ".mm-scr.mm-on2 .mm-ok path{animation:mm-draw .5s .9s ease-out forwards}",
 "@keyframes mm-draw{to{stroke-dashoffset:0}}",
-".mm-done h5{margin:0 0 4px;font:800 19px var(--head);letter-spacing:-.02em;color:#0e1a31}",
+".mm-done .mm-h5{margin:0 0 4px;font:800 19px var(--head);letter-spacing:-.02em;color:#0e1a31}",
 ".mm-done p{margin:0 0 12px;font-size:11px;color:#7b889e}",
 ".mm-rec{text-align:left;background:#f6f8fb;border-radius:18px;padding:11px 14px;margin-bottom:10px}",
 ".mm-rec div{display:flex;justify-content:space-between;font-size:11px;color:#4a566c;padding:3px 0}",
@@ -975,7 +975,7 @@ var HTML = ''
 +    '<div class="mm-hd"><div class="mm-h4">Lumen &amp; Co.</div><div class="mm-hdr"><div class="mm-ib"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0e1a31" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg></div><div class="mm-ib">'+BAG+'<em class="mm-cartn">0</em></div></div></div>'
 +    '<div class="mm-search"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#8592a8" stroke-width="3" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Search products</div>'
 +    '<div class="mm-pts"><div class="mm-pst">'+STAR+'</div><div><b>1,240 points</b><small>Gold member Â· 212 to Platinum</small></div><div class="bar"><i></i></div></div>'
-+    '<div class="mm-promo"><div class="sh"></div><small>SUMMER DROP</small><h5>Up to 30% off</h5><span class="b">Shop now â†’</span></div>'
++    '<div class="mm-promo"><div class="sh"></div><small>SUMMER DROP</small><div class="mm-h5">Up to 30% off</div><span class="b">Shop now â†’</span></div>'
 +    '<div class="mm-grid"><div class="mm-tile"><div class="im" style="background:#dff3ff">'+BOTTLE+'</div><span class="mm-hrt" id="mm-h1">'+HEART+'</span><b>Glow Serum</b><s>30 ml</s><u>$48</u></div>'
 +    '<div class="mm-tile"><div class="im" style="background:#fff1de">'+TOTE+'</div><span class="mm-hrt">'+HEART+'</span><b>Daily Tote</b><s>Canvas</s><u>$36</u></div></div>'
 +   '</div>'
@@ -988,7 +988,7 @@ var HTML = ''
 +   '</div>'
 +   '<div class="mm-scr s2"><div class="mm-done mm-conf">'
 +    '<div class="mm-ok"><svg viewBox="0 0 96 96"><circle cx="48" cy="48" r="42"/><path d="M30 49l13 13 24-27"/></svg></div>'
-+    '<h5>Payment successful</h5><p>Order #1042 Â· arrives Friday</p>'
++    '<div class="mm-h5">Payment successful</div><p>Order #1042 Â· arrives Friday</p>'
 +    '<div class="mm-rec"><div><span>Glow Serum 30 ml</span><span>$48.00</span></div><div><span>Shipping</span><span>Free</span></div><div class="t"><span>Total</span><span>$48.00</span></div></div>'
 +    '<div class="mm-earn">'+STAR.replace('fill="#fff"','fill="#e8a400"').replace('<svg','<svg width="14" height="14"')+' +48 reward points earned</div>'
 +    '<div class="mm-trk">Track order</div>'
