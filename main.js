@@ -782,7 +782,7 @@ var CSS=[
 ".mm-scr.mm-on2{opacity:1;transform:none;filter:none}",
 ".mm-scr.mm-out{transform:translateX(-34px) scale(.96)}",
 ".mm-hd{display:flex;justify-content:space-between;align-items:center;margin:2px 0 10px}",
-".mm-hd h4{margin:0;font:800 18px var(--head);letter-spacing:-.02em;color:#0e1a31}",
+".mm-hd .mm-h4{margin:0;font:800 18px var(--head);letter-spacing:-.02em;color:#0e1a31}",
 ".mm-ib{position:relative;width:34px;height:34px;border-radius:12px;background:#f1f4f9;display:grid;place-items:center;margin-left:6px}",
 ".mm-ib em{position:absolute;right:-4px;top:-4px;min-width:16px;height:16px;border-radius:8px;background:var(--orange);color:#fff;font:700 10px/16px var(--head);text-align:center;font-style:normal;transition:transform .4s cubic-bezier(.2,2,.3,1)}",
 ".mm-ib em.mm-pop{transform:scale(1.4)}",
@@ -972,7 +972,7 @@ var HTML = ''
 +  '<div class="mm-layer mm-screen" style="--z:2;--ex:110" id="mm-screenL">'
 +   '<div class="mm-sb"><span>9:41</span><span><i style="width:14px;height:8px"></i><i style="width:11px;height:11px;border-radius:50%"></i><i style="width:22px;height:11px;border-radius:3px"></i></span></div>'
 +   '<div class="mm-scr s0 mm-on2">'
-+    '<div class="mm-hd"><h4>Lumen &amp; Co.</h4><div class="mm-hdr"><div class="mm-ib"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0e1a31" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg></div><div class="mm-ib">'+BAG+'<em class="mm-cartn">0</em></div></div></div>'
++    '<div class="mm-hd"><div class="mm-h4">Lumen &amp; Co.</div><div class="mm-hdr"><div class="mm-ib"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0e1a31" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg></div><div class="mm-ib">'+BAG+'<em class="mm-cartn">0</em></div></div></div>'
 +    '<div class="mm-search"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#8592a8" stroke-width="3" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Search products</div>'
 +    '<div class="mm-pts"><div class="mm-pst">'+STAR+'</div><div><b>1,240 points</b><small>Gold member Â· 212 to Platinum</small></div><div class="bar"><i></i></div></div>'
 +    '<div class="mm-promo"><div class="sh"></div><small>SUMMER DROP</small><h5>Up to 30% off</h5><span class="b">Shop now â†’</span></div>'
@@ -980,7 +980,7 @@ var HTML = ''
 +    '<div class="mm-tile"><div class="im" style="background:#fff1de">'+TOTE+'</div><span class="mm-hrt">'+HEART+'</span><b>Daily Tote</b><s>Canvas</s><u>$36</u></div></div>'
 +   '</div>'
 +   '<div class="mm-scr s1">'
-+    '<div class="mm-hd"><h4>Wishlist <span style="color:#8592a8;font-weight:700">3</span></h4><div class="mm-ib">'+BAG+'<em class="mm-cartn">0</em></div></div>'
++    '<div class="mm-hd"><div class="mm-h4">Wishlist <span style="color:#8592a8;font-weight:700">3</span></div><div class="mm-ib">'+BAG+'<em class="mm-cartn">0</em></div></div>'
 +    '<div class="mm-wl m1"><div class="th" style="background:#dff3ff">'+BOTTLE+'</div><div class="tx"><b>Glow Serum 30 ml</b><span>$48.00</span><s>$56.00</s><br><i class="dr">PRICE DROP âˆ’15%</i></div><div class="go"><svg class="pl" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l5 5L19 7"/></svg></div></div>'
 +    '<div class="mm-wl"><div class="th" style="background:#fff1de">'+TOTE+'</div><div class="tx"><b>Daily Tote</b><span>$36.00</span><br><i class="dr" style="background:#eef1f6;color:#7b889e">IN STOCK</i></div><div class="go"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></div></div>'
 +    '<div class="mm-wl"><div class="th" style="background:#efe6ff">'+HOOD+'</div><div class="tx"><b>Cloud Hoodie</b><span>$72.00</span><br><i class="dr" style="background:#fff1de;color:#c46a00">LOW STOCK</i></div><div class="go"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></div></div>'
@@ -995,7 +995,7 @@ var HTML = ''
 +    '<i style="background:#ffc83d;--cx:-90px;--cy:-40px"></i><i style="background:#00cdfe;--cx:90px;--cy:-50px"></i><i style="background:#5ee38b;--cx:-60px;--cy:-80px"></i><i style="background:#ff7a45;--cx:70px;--cy:-10px"></i><i style="background:#7a3cff;--cx:-110px;--cy:20px"></i><i style="background:#ffc83d;--cx:110px;--cy:10px"></i><i style="background:#00cdfe;--cx:20px;--cy:-90px"></i><i style="background:#5ee38b;--cx:-30px;--cy:-60px"></i>'
 +   '</div></div>'
 +   '<div class="mm-scr s3"><div class="mm-rw">'
-+    '<div class="mm-hd"><h4>Rewards</h4><div class="mm-ib"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ffb020" stroke="none"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.3l1.1-6.2L3 9.7l6.2-.9z"/></svg></div></div>'
++    '<div class="mm-hd"><div class="mm-h4">Rewards</div><div class="mm-ib"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ffb020" stroke="none"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.3l1.1-6.2L3 9.7l6.2-.9z"/></svg></div></div>'
 +    '<div class="mm-ring"><svg viewBox="0 0 132 132"><circle class="bg" cx="66" cy="66" r="54"/><circle class="fg" cx="66" cy="66" r="54"/></svg><div class="c"><b id="mm-pts">1,240</b><small>points</small></div></div>'
 +    '<div class="mm-tier"><span>â˜… Gold</span><span>212 pts to Platinum</span></div><div class="mm-tb"><i></i></div>'
 +    '<div class="mm-rwd m1"><div class="ic" style="background:#dcf9e7"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f9b52" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16v4H4zM6 12v8h12v-8M12 8v12M12 8c-3 0-4-4-1-4 2 0 1 4 1 4zm0 0c3 0 4-4 1-4-2 0-1 4-1 4z"/></svg></div><div><b>$10 off coupon</b><small>500 pts</small></div><span class="rd"><span class="n">Redeem</span><span class="y">âœ“ Redeemed</span></span></div>'
