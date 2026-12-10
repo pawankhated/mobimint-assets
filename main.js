@@ -192,6 +192,7 @@
   let seen = false;
   try { seen = sessionStorage.getItem('mm-seen') === '1'; sessionStorage.setItem('mm-seen', '1'); } catch (e) { }
   const intro = G.timeline({ defaults: { ease: 'expo.out' } });
+  if (!seen) intro.timeScale(2.5); // [mm-perf2] first-visit loader ~2.6s -> ~1s
   const loader = $('.loader');
   if (loader && !seen) {
     const pctEl = $('.ld-pct span'), pct = { v: 0 };
@@ -382,14 +383,18 @@
   const pick = () => { qd = false;
     const ranked = [...seen.entries()].filter(([, r]) => r >= .3).sort((a, b) => b[1] - a[1]).slice(0, MAX).map(([el]) => el);
     vids.forEach(el => {
-      if (ranked.includes(el)) { if (el.paused) { const p = el.play(); if (p && p.catch) p.catch(() => {}); } }
+      if (ranked.includes(el)) { if (el.paused && el.getAttribute('src')) { const p = el.play(); if (p && p.catch) p.catch(() => {}); } }
       else if (!el.paused) el.pause();
     });
   };
+  // [mm-perf2] videos start loading only after the first real interaction (scroll / touch / key / mouse)
+  let mmAct = false;
+  const mmArm = () => { if (mmAct) return; mmAct = true; vids.forEach(v => { if (seen.has(v) && !v.getAttribute('src') && v.dataset.src) { v.src = v.dataset.src; v.preload = 'metadata'; v.load(); } }); if (!qd) { qd = true; requestAnimationFrame(pick); } };
+  ['scroll', 'wheel', 'touchstart', 'pointerdown', 'keydown', 'mousemove'].forEach(ev => addEventListener(ev, mmArm, { once: true, passive: true }));
   const vio = new IntersectionObserver(entries => {
     entries.forEach(en => {
       const el = en.target;
-      if (en.isIntersecting && !el.getAttribute('src')) { el.src = el.dataset.src; el.preload = 'metadata'; el.load(); }
+      if (en.isIntersecting && mmAct && !el.getAttribute('src')) { el.src = el.dataset.src; el.preload = 'metadata'; el.load(); }
       const r = en.isIntersecting ? en.intersectionRect.width * en.intersectionRect.height / Math.max(1, en.boundingClientRect.width * en.boundingClientRect.height) : 0;
       if (r > 0) seen.set(el, r); else seen.delete(el);
     });
@@ -1062,8 +1067,9 @@ function resize(){
 var r=stage.getBoundingClientRect();SW=r.width;SH=r.height;
 S=Math.min(r.width/900,r.height/790,1.12);
 var dpr=Math.min(window.devicePixelRatio||1,MM_LOW?1:1.5);
+var hw=hero.clientWidth,hh=hero.clientHeight;
 [cB,cF].forEach(function(c){c.width=r.width*dpr;c.height=r.height*dpr});
-fx.width=hero.clientWidth*dpr;fx.height=hero.clientHeight*dpr;
+fx.width=hw*dpr;fx.height=hh*dpr;
 }
 window.addEventListener('resize',resize);resize();
 setTimeout(resize,600);
